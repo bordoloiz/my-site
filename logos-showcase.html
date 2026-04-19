@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Logo Showcase — Saranga Pani</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Sora:wght@300;400&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Sora', sans-serif;
+      font-size: 13px;
+      font-weight: 300;
+      background: #111;
+      color: #ccc;
+    }
+
+    /* ── PAGE HEADER ── */
+    .page-header {
+      padding: 48px 52px 32px;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .page-header h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.6rem;
+      font-weight: 300;
+      color: #F2EDE4;
+      margin-bottom: 6px;
+    }
+    .page-header p { color: #666; font-size: 0.78rem; letter-spacing: 0.04em; }
+
+    /* ── GRID ── */
+    .showcase-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2px;
+      padding: 2px;
+    }
+    @media (max-width: 700px) { .showcase-grid { grid-template-columns: 1fr; } }
+
+    .panel {
+      padding: 64px 52px;
+      display: flex;
+      flex-direction: column;
+      gap: 52px;
+    }
+
+    /* Dark panels */
+    .panel-dark  { background: #09080D; }
+    .panel-dark-2 { background: #0F0E16; }
+
+    /* Light panels */
+    .panel-light   { background: #FFFFFF; }
+    .panel-light-2 { background: #F5F2EC; }
+
+    /* ── PANEL LABELS ── */
+    .panel-label {
+      font-size: 0.62rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      margin-bottom: -36px;
+    }
+    .panel-dark   .panel-label,
+    .panel-dark-2 .panel-label { color: #3A3550; }
+    .panel-light  .panel-label,
+    .panel-light-2 .panel-label { color: #C0BAB0; }
+
+    /* ── LOGO SLOTS ── */
+    .logo-slot {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .logo-caption {
+      font-size: 0.62rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+    .panel-dark   .logo-caption,
+    .panel-dark-2 .logo-caption { color: #3A3550; }
+    .panel-light  .logo-caption,
+    .panel-light-2 .logo-caption { color: #C0BAB0; }
+
+    /* ── SVG WRAPPERS ── */
+
+    /* On dark: text = #F2EDE4 */
+    .panel-dark   .logo-wrap,
+    .panel-dark-2 .logo-wrap { color: #F2EDE4; }
+
+    /* On light: text = #0F0E16 */
+    .panel-light  .logo-wrap,
+    .panel-light-2 .logo-wrap { color: #0F0E16; }
+
+    /* Size variants */
+    .logo-wrap.full svg  { width: 100%; max-width: 310px; height: auto; }
+    .logo-wrap.half svg  { width: 100%; max-width: 200px; height: auto; }
+    .logo-wrap.small svg { width: 100%; max-width: 140px; height: auto; }
+
+    /* ── DIVIDER ── */
+    .slot-divider {
+      height: 1px;
+      opacity: 0.08;
+    }
+    .panel-dark   .slot-divider,
+    .panel-dark-2 .slot-divider { background: #fff; }
+    .panel-light  .slot-divider,
+    .panel-light-2 .slot-divider { background: #000; }
+
+    /* ── COLUMN HEADERS ── */
+    .col-header {
+      padding: 20px 52px;
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2px;
+    }
+    .col-title {
+      font-size: 0.68rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: #444;
+      padding: 0 0 4px;
+    }
+    .col-title span { color: #C4903F; }
+
+    /* ── BOTTOM NOTES ── */
+    .notes {
+      padding: 36px 52px 52px;
+      border-top: 1px solid rgba(255,255,255,0.06);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+    }
+    @media (max-width: 700px) { .notes { grid-template-columns: 1fr; } }
+    .note h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.1rem;
+      font-weight: 400;
+      color: #F2EDE4;
+      margin-bottom: 10px;
+    }
+    .note p {
+      font-size: 0.8rem;
+      color: #555;
+      line-height: 1.8;
+    }
+    .note p + p { margin-top: 8px; }
+    .note strong { color: #C4903F; font-weight: 400; }
+  </style>
+</head>
+<body>
+
+  <div class="page-header">
+    <h1>Logo Options — Saranga Pani</h1>
+    <p>Each logo shown at full size and reduced scale · Dark and light backgrounds</p>
+  </div>
+
+  <div class="col-header">
+    <div class="col-title">Logo V1 — <span>Mark + Wordmark</span></div>
+    <div class="col-title">Logo V2 — <span>Typographic</span></div>
+  </div>
+
+  <!-- ── ROW 1: DARK BACKGROUNDS ── -->
+  <div class="showcase-grid">
+
+    <!-- V1 on dark -->
+    <div class="panel panel-dark">
+      <div class="panel-label">Dark Background</div>
+
+      <div class="logo-slot">
+        <div class="logo-caption">Full size</div>
+        <div class="logo-wrap full">
+          <!-- LOGO V1 INLINE -->
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 56">
+            <polygon points="28,4 52,28 28,52 4,28" fill="none" stroke="#C4903F" stroke-width="1.1"/>
+            <polygon points="28,17 39,28 28,39 17,28" fill="#C4903F"/>
+            <line x1="28" y1="4"  x2="28" y2="17" stroke="#C4903F" stroke-width="0.9" opacity="0.55"/>
+            <line x1="52" y1="28" x2="39" y2="28" stroke="#C4903F" stroke-width="0.9" opacity="0.55"/>
+            <line x1="28" y1="52" x2="28" y2="39" stroke="#C4903F" stroke-width="0.9" opacity="0.55"/>
+            <line x1="4"  y1="28" x2="17" y2="28" stroke="#C4903F" stroke-width="0.9" opacity="0.55"/>
+            <circle cx="28" cy="4"  r="1.4" fill="#C4903F"/>
+            <circle cx="52" cy="28" r="1.4" fill="#C4903F"/>
+            <circle cx="28" cy="52" r="1.4" fill="#C4903F"/>
+            <circle cx="4"  cy="28" r="1.4" fill="#C4903F"/>
+            <text x="70" y="31" font-family="'Cormorant Garamond', Georgia, serif" font-size="21" font-weight="300" letter-spacing="3.5" fill="currentColor">SARANGA PANI</text>
+            <line x1="70" y1="36" x2="308" y2="36" stroke="#C4903F" stroke-width="0.5" opacity="0.4"/>
+            <text x="70" y="48" font-family="'Sora', Arial, sans-serif" font-size="7.5" font-weight="300" letter-spacing="3.2" fill="#C4903F">DIGITAL EXPERIENCE  ·  GCC</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="slot-divider"></div>
+
+      <div class="logo-slot">
+        <div class="logo-caption">Reduced — navigation scale</div>
+        <div class="logo-wrap half">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 56">
+            <polygon points="28,4 52,28 28,52 4,28" fill="none" stroke="#C4903F" stroke-width="1.1"/>
+            <polygon points="28,17 39,28 28,39 17,28" fill="#C4903F"/>
+            <line x1="28" y1="4"  x2="28" y2="17" stroke="#C4903F" stroke-width="0.9" opacity="0.55"/>
+            <line x1="52" y1="28" x2="39" y2="28" stroke="#C4903F" stroke-width="0.9" opacity="0.55"/>
+            <line x1="28" y1="52" x2="28" y2="39" stroke="#C4903F" stroke-width="0.9" opacity="0.55"/>
+            <line x1="4"  y1="28" x2="17" y2="28" stroke="#C4903F" stroke-width="0.9" opacity="0.55"/>
+            <circle cx="28" cy="4"  r="1.4" fill="#C4903F"/>
+            <circle cx="52" cy="28" r="1.4" fill="#C4903F"/>
+            <circle cx="28" cy="52" r="1.4" fill="#C4903F"/>
+            <circle cx="4"  cy="28" r="1.4" fill="#C4903F"/>
+            <text x="70" y="31" font-family="'Cormorant Garamond', Georgia, serif" font-size="21" font-weight="300" letter-spacing="3.5" fill="currentColor">SARANGA PANI</text>
+            <line x1="70" y1="36" x2="308" y2="36" stroke="#C4903F" stroke-width="0.5" opacity="0.4"/>
+            <text x="70" y="48" font-family="'Sora', Arial, sans-serif" font-size="7.5" font-weight="300" letter-spacing="3.2" fill="#C4903F">DIGITAL EXPERIENCE  ·  GCC</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="slot-divider"></div>
+
+      <div class="logo-slot">
+        <div class="logo-caption">Mark only — favicon / icon scale</div>
+        <div class="logo-wrap small">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56" style="max-width:64px">
+            <polygon points="28,4 52,28 28,52 4,28" fill="none" stroke="#C4903F" stroke-width="1.5"/>
+            <polygon points="28,17 39,28 28,39 17,28" fill="#C4903F"/>
+            <line x1="28" y1="4"  x2="28" y2="17" stroke="#C4903F" stroke-width="1" opacity="0.55"/>
+            <line x1="52" y1="28" x2="39" y2="28" stroke="#C4903F" stroke-width="1" opacity="0.55"/>
+            <line x1="28" y1="52" x2="28" y2="39" stroke="#C4903F" stroke-width="1" opacity="0.55"/>
+            <line x1="4"  y1="28" x2="17" y2="28" stroke="#C4903F" stroke-width="1" opacity="0.55"/>
+            <circle cx="28" cy="4"  r="1.8" fill="#C4903F"/>
+            <circle cx="52" cy="28" r="1.8" fill="#C4903F"/>
+            <circle cx="28" cy="52" r="1.8" fill="#C4903F"/>
+            <circle cx="4"  cy="28" r="1.8" fill="#C4903F"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <!-- V2 on dark -->
+    <div class="panel panel-dark-2">
+      <div class="panel-label">Dark Background</div>
+
+      <div class="logo-slot">
+        <div class="logo-caption">Full size</div>
+        <div class="logo-wrap full">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 248 84">
+            <text x="3" y="17" font-family="'Sora', Arial, sans-serif" font-size="8.5" font-weight="400" letter-spacing="6.5" fill="currentColor" opacity="0.5">SARANGA</text>
+            <line x1="0" y1="24" x2="248" y2="24" stroke="#C4903F" stroke-width="0.75" opacity="0.65"/>
+            <text x="0" y="72" font-family="'Cormorant Garamond', Georgia, serif" font-size="54" font-weight="300" font-style="italic" letter-spacing="-0.5"><tspan fill="currentColor">Pani</tspan><tspan fill="#C4903F">.</tspan></text>
+            <text x="3" y="82" font-family="'Sora', Arial, sans-serif" font-size="7" font-weight="300" letter-spacing="3" fill="#C4903F" opacity="0.85">Digital Experience Consulting  ·  GCC</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="slot-divider"></div>
+
+      <div class="logo-slot">
+        <div class="logo-caption">Reduced — navigation scale</div>
+        <div class="logo-wrap half">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 248 84">
+            <text x="3" y="17" font-family="'Sora', Arial, sans-serif" font-size="8.5" font-weight="400" letter-spacing="6.5" fill="currentColor" opacity="0.5">SARANGA</text>
+            <line x1="0" y1="24" x2="248" y2="24" stroke="#C4903F" stroke-width="0.75" opacity="0.65"/>
+            <text x="0" y="72" font-family="'Cormorant Garamond', Georgia, serif" font-size="54" font-weight="300" font-style="italic" letter-spacing="-0.5"><tspan fill="currentColor">Pani</tspan><tspan fill="#C4903F">.</tspan></text>
+            <text x="3" y="82" font-family="'Sora', Arial, sans-serif" font-size="7" font-weight="300" letter-spacing="3" fill="#C4903F" opacity="0.85">Digital Experience Consulting  ·  GCC</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="slot-divider"></div>
+
+      <div class="logo-slot">
+        <div class="logo-caption">Minimal — name only</div>
+        <div class="logo-wrap small">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 60">
+            <line x1="0" y1="8" x2="160" y2="8" stroke="#C4903F" stroke-width="0.75" opacity="0.65"/>
+            <text x="0" y="50" font-family="'Cormorant Garamond', Georgia, serif" font-size="42" font-weight="300" font-style="italic" letter-spacing="-0.5"><tspan fill="currentColor">Pani</tspan><tspan fill="#C4903F">.</tspan></text>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── ROW 2: LIGHT BACKGROUNDS ── -->
+  <div class="showcase-grid" style="margin-top:2px">
+
+    <!-- V1 on light -->
+    <div class="panel panel-light">
+      <div class="panel-label">Light Background</div>
+
+      <div class="logo-slot">
+        <div class="logo-caption">Full size</div>
+        <div class="logo-wrap full">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 56">
+            <polygon points="28,4 52,28 28,52 4,28" fill="none" stroke="#C4903F" stroke-width="1.1"/>
+            <polygon points="28,17 39,28 28,39 17,28" fill="#C4903F"/>
+            <line x1="28" y1="4"  x2="28" y2="17" stroke="#C4903F" stroke-width="0.9" opacity="0.55"/>
+            <line x1="52" y1="28" x2="39" y2="28" stroke="#C4903F" stroke-width="0.9" opacity="0.55"/>
+            <line x1="28" y1="52" x2="28" y2="39" stroke="#C4903F" stroke-width="0.9" opacity="0.55"/>
+            <line x1="4"  y1="28" x2="17" y2="28" stroke="#C4903F" stroke-width="0.9" opacity="0.55"/>
+            <circle cx="28" cy="4"  r="1.4" fill="#C4903F"/>
+            <circle cx="52" cy="28" r="1.4" fill="#C4903F"/>
+            <circle cx="28" cy="52" r="1.4" fill="#C4903F"/>
+            <circle cx="4"  cy="28" r="1.4" fill="#C4903F"/>
+            <text x="70" y="31" font-family="'Cormorant Garamond', Georgia, serif" font-size="21" font-weight="300" letter-spacing="3.5" fill="currentColor">SARANGA PANI</text>
+            <line x1="70" y1="36" x2="308" y2="36" stroke="#C4903F" stroke-width="0.5" opacity="0.4"/>
+            <text x="70" y="48" font-family="'Sora', Arial, sans-serif" font-size="7.5" font-weight="300" letter-spacing="3.2" fill="#C4903F">DIGITAL EXPERIENCE  ·  GCC</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="slot-divider"></div>
+
+      <div class="logo-slot">
+        <div class="logo-caption">Reduced — navigation scale</div>
+        <div class="logo-wrap half">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 56">
+            <polygon points="28,4 52,28 28,52 4,28" fill="none" stroke="#C4903F" stroke-width="1.1"/>
+            <polygon points="28,17 39,28 28,39 17,28" fill="#C4903F"/>
+            <line x1="28" y1="4"  x2="28" y2="17" stroke="#C4903F" stroke-width="0.9" opacity="0.55"/>
+            <line x1="52" y1="28" x2="39" y2="28" stroke="#C4903F" stroke-width="0.9" opacity="0.55"/>
+            <line x1="28" y1="52" x2="28" y2="39" stroke="#C4903F" stroke-width="0.9" opacity="0.55"/>
+            <line x1="4"  y1="28" x2="17" y2="28" stroke="#C4903F" stroke-width="0.9" opacity="0.55"/>
+            <circle cx="28" cy="4"  r="1.4" fill="#C4903F"/>
+            <circle cx="52" cy="28" r="1.4" fill="#C4903F"/>
+            <circle cx="28" cy="52" r="1.4" fill="#C4903F"/>
+            <circle cx="4"  cy="28" r="1.4" fill="#C4903F"/>
+            <text x="70" y="31" font-family="'Cormorant Garamond', Georgia, serif" font-size="21" font-weight="300" letter-spacing="3.5" fill="currentColor">SARANGA PANI</text>
+            <line x1="70" y1="36" x2="308" y2="36" stroke="#C4903F" stroke-width="0.5" opacity="0.4"/>
+            <text x="70" y="48" font-family="'Sora', Arial, sans-serif" font-size="7.5" font-weight="300" letter-spacing="3.2" fill="#C4903F">DIGITAL EXPERIENCE  ·  GCC</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="slot-divider"></div>
+
+      <div class="logo-slot">
+        <div class="logo-caption">Mark only — icon scale</div>
+        <div class="logo-wrap small">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56" style="max-width:64px">
+            <polygon points="28,4 52,28 28,52 4,28" fill="none" stroke="#C4903F" stroke-width="1.5"/>
+            <polygon points="28,17 39,28 28,39 17,28" fill="#C4903F"/>
+            <line x1="28" y1="4"  x2="28" y2="17" stroke="#C4903F" stroke-width="1" opacity="0.55"/>
+            <line x1="52" y1="28" x2="39" y2="28" stroke="#C4903F" stroke-width="1" opacity="0.55"/>
+            <line x1="28" y1="52" x2="28" y2="39" stroke="#C4903F" stroke-width="1" opacity="0.55"/>
+            <line x1="4"  y1="28" x2="17" y2="28" stroke="#C4903F" stroke-width="1" opacity="0.55"/>
+            <circle cx="28" cy="4"  r="1.8" fill="#C4903F"/>
+            <circle cx="52" cy="28" r="1.8" fill="#C4903F"/>
+            <circle cx="28" cy="52" r="1.8" fill="#C4903F"/>
+            <circle cx="4"  cy="28" r="1.8" fill="#C4903F"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <!-- V2 on light -->
+    <div class="panel panel-light-2">
+      <div class="panel-label">Light Background</div>
+
+      <div class="logo-slot">
+        <div class="logo-caption">Full size</div>
+        <div class="logo-wrap full">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 248 84">
+            <text x="3" y="17" font-family="'Sora', Arial, sans-serif" font-size="8.5" font-weight="400" letter-spacing="6.5" fill="currentColor" opacity="0.45">SARANGA</text>
+            <line x1="0" y1="24" x2="248" y2="24" stroke="#C4903F" stroke-width="0.75" opacity="0.65"/>
+            <text x="0" y="72" font-family="'Cormorant Garamond', Georgia, serif" font-size="54" font-weight="300" font-style="italic" letter-spacing="-0.5"><tspan fill="currentColor">Pani</tspan><tspan fill="#C4903F">.</tspan></text>
+            <text x="3" y="82" font-family="'Sora', Arial, sans-serif" font-size="7" font-weight="300" letter-spacing="3" fill="#C4903F" opacity="0.85">Digital Experience Consulting  ·  GCC</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="slot-divider"></div>
+
+      <div class="logo-slot">
+        <div class="logo-caption">Reduced — navigation scale</div>
+        <div class="logo-wrap half">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 248 84">
+            <text x="3" y="17" font-family="'Sora', Arial, sans-serif" font-size="8.5" font-weight="400" letter-spacing="6.5" fill="currentColor" opacity="0.45">SARANGA</text>
+            <line x1="0" y1="24" x2="248" y2="24" stroke="#C4903F" stroke-width="0.75" opacity="0.65"/>
+            <text x="0" y="72" font-family="'Cormorant Garamond', Georgia, serif" font-size="54" font-weight="300" font-style="italic" letter-spacing="-0.5"><tspan fill="currentColor">Pani</tspan><tspan fill="#C4903F">.</tspan></text>
+            <text x="3" y="82" font-family="'Sora', Arial, sans-serif" font-size="7" font-weight="300" letter-spacing="3" fill="#C4903F" opacity="0.85">Digital Experience Consulting  ·  GCC</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="slot-divider"></div>
+
+      <div class="logo-slot">
+        <div class="logo-caption">Minimal — name only</div>
+        <div class="logo-wrap small">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 60">
+            <line x1="0" y1="8" x2="160" y2="8" stroke="#C4903F" stroke-width="0.75" opacity="0.65"/>
+            <text x="0" y="50" font-family="'Cormorant Garamond', Georgia, serif" font-size="42" font-weight="300" font-style="italic" letter-spacing="-0.5"><tspan fill="currentColor">Pani</tspan><tspan fill="#C4903F">.</tspan></text>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── NOTES ── -->
+  <div class="notes">
+    <div class="note">
+      <h3>Logo V1 — Mark + Wordmark</h3>
+      <p>The mark is a <strong>nested diamond compass</strong> — outer frame, inner solid, and four connecting spines with tip anchors. References the Islamic geometric pattern from the website without being literal. Works as a standalone icon at 32px+.</p>
+      <p>Wordmark is Cormorant Garamond tracked at 3.5px — formal, architectural. Tagline in Sora at 7.5px maintains hierarchy. The gold rule between name and tagline grounds the composition.</p>
+      <p><strong>Best for:</strong> Nav bar, email signatures, presentations, proposals.</p>
+    </div>
+    <div class="note">
+      <h3>Logo V2 — Typographic</h3>
+      <p>A <strong>vertical typographic lock-up</strong> with deliberate contrast: small tracked "SARANGA" at low opacity against a large italic "Pani." The gold period is a punctuation device — declarative, confident, and memorable as a brand quirk.</p>
+      <p>The gold rule between rows creates a structural anchor. At reduced scale, the mark strips to just the rule + "Pani." — still fully readable and distinctive.</p>
+      <p><strong>Best for:</strong> Cover pages, presentations, website hero, social headers.</p>
+    </div>
+  </div>
+
+</body>
+</html>

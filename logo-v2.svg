@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 248 84" width="248" height="84" role="img" aria-label="Saranga Pani">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,300;1,400&family=Sora:wght@300;400&display=swap');
+    </style>
+  </defs>
+
+  <!-- ── LABEL: small tracked SARANGA ── -->
+  <text
+    x="3" y="17"
+    font-family="'Sora', Arial, sans-serif"
+    font-size="8.5"
+    font-weight="400"
+    letter-spacing="6.5"
+    fill="currentColor"
+    opacity="0.5"
+  >SARANGA</text>
+
+  <!-- ── GOLD RULE ── -->
+  <line x1="0" y1="24" x2="248" y2="24"
+        stroke="#C4903F" stroke-width="0.75" opacity="0.65"/>
+
+  <!-- ── LARGE ITALIC "Pani." ── -->
+  <text
+    x="0" y="72"
+    font-family="'Cormorant Garamond', Georgia, serif"
+    font-size="54"
+    font-weight="300"
+    font-style="italic"
+    letter-spacing="-0.5"
+  ><tspan fill="currentColor">Pani</tspan><tspan fill="#C4903F">.</tspan></text>
+
+  <!-- ── TAGLINE ── -->
+  <text
+    x="3" y="82"
+    font-family="'Sora', Arial, sans-serif"
+    font-size="7"
+    font-weight="300"
+    letter-spacing="3"
+    fill="#C4903F"
+    opacity="0.85"
+  >Digital Experience Consulting  ·  GCC</text>
+</svg>

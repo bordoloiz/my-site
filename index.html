@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saranga Pani — Digital Experience Consulting, GCC</title>
+  <meta name="description" content="Digital Experience Consulting & Implementation practice for the Middle East. CX advisory, design thinking, product management, and platform delivery across the GCC." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Sora:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ── AMBIENT ─────────────────────────────── -->
+  <div class="geo-pattern" aria-hidden="true"></div>
+  <div class="noise-layer"  aria-hidden="true"></div>
+
+  <div class="page">
+
+    <!-- ── NAV ──────────────────────────────── -->
+    <nav class="nav" id="nav">
+      <a href="#" class="nav-logo" aria-label="Saranga Pani">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 56" height="32" aria-hidden="true">
+          <polygon points="28,4 52,28 28,52 4,28" fill="none" stroke="#C4903F" stroke-width="1.1"/>
+          <polygon points="28,17 39,28 28,39 17,28" fill="#C4903F"/>
+          <line x1="28" y1="4"  x2="28" y2="17" stroke="#C4903F" stroke-width="0.9" opacity="0.55"/>
+          <line x1="52" y1="28" x2="39" y2="28" stroke="#C4903F" stroke-width="0.9" opacity="0.55"/>
+          <line x1="28" y1="52" x2="28" y2="39" stroke="#C4903F" stroke-width="0.9" opacity="0.55"/>
+          <line x1="4"  y1="28" x2="17" y2="28" stroke="#C4903F" stroke-width="0.9" opacity="0.55"/>
+          <circle cx="28" cy="4"  r="1.4" fill="#C4903F"/>
+          <circle cx="52" cy="28" r="1.4" fill="#C4903F"/>
+          <circle cx="28" cy="52" r="1.4" fill="#C4903F"/>
+          <circle cx="4"  cy="28" r="1.4" fill="#C4903F"/>
+          <text x="70" y="31" font-family="'Cormorant Garamond', Georgia, serif" font-size="21" font-weight="300" letter-spacing="3.5" fill="#F2EDE4">SARANGA PANI</text>
+          <line x1="70" y1="36" x2="308" y2="36" stroke="#C4903F" stroke-width="0.5" opacity="0.4"/>
+          <text x="70" y="48" font-family="'Sora', Arial, sans-serif" font-size="7.5" font-weight="300" letter-spacing="3.2" fill="#C4903F">DIGITAL EXPERIENCE  ·  GCC</text>
+        </svg>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#services" onclick="closeMenu()">Services</a></li>
+        <li><a href="#about"    onclick="closeMenu()">About</a></li>
+        <li><a href="#contact"  onclick="closeMenu()">Contact</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta">Book a Call</a>
+      <button class="nav-mobile-toggle" id="menu-toggle" aria-label="Menu" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <!-- ── HERO ─────────────────────────────── -->
+    <section class="hero">
+      <div class="hero-glow-main" aria-hidden="true"></div>
+      <div class="hero-glow-sub"  aria-hidden="true"></div>
+
+      <div class="eyebrow hero-eyebrow">Dubai &nbsp;·&nbsp; GCC Digital Experience Practice</div>
+
+      <h1 class="hero-headline">
+        Strategy, product management,<br />
+        engineering, consulting —<br />
+        over a decade building across all four.<br />
+        <em>Most advisors see the landscape.<br />We have navigated it from every angle.</em>
+      </h1>
+
+      <div class="hero-bottom">
+        <p class="hero-body">
+          Government ministries, public sector entities, and large enterprises across the GCC face the same tension: the advisory is sharp, but the delivery stalls. The roadmap is clear, but the team that built it has moved on. <strong>We built this practice to close that gap — to consult like a trusted advisor and deliver like your extended arm.</strong>
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn-primary">Book a Discovery Call</a>
+          <a href="#services" class="btn-ghost">Explore what we do</a>
+        </div>
+      </div>
+
+      <div class="hero-scroll-hint" aria-hidden="true">
+        <div class="scroll-line"></div>
+        <span>Scroll</span>
+      </div>
+    </section>
+
+    <div class="h-rule"></div>
+
+    <!-- ── CLIENTS ───────────────────────────── -->
+    <section class="clients container" aria-label="Clients">
+      <div class="clients-inner">
+        <span class="clients-label">Trusted across</span>
+        <div class="clients-divider" aria-hidden="true"></div>
+        <div class="clients-list">
+          <span class="client-tag">Sports &amp; Entertainment</span>
+          <span class="client-tag">Leading Freezones</span>
+          <span class="client-tag">Government Ministries &amp; Departments</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SERVICES ──────────────────────────── -->
+    <section class="services container" id="services">
+      <div class="services-header reveal">
+        <h2 class="services-title">
+          Six service lines.<br />
+          <em>One integrated practice.</em>
+        </h2>
+        <p class="services-intro reveal reveal-d1">
+          Advisory and implementation are not separate engagements here. They are two movements of the same work — each service line designed to carry the client further along their digital journey, with continuity of thinking and accountability at every stage.
+        </p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card reveal reveal-d1">
+          <span class="service-num">01</span>
+          <h3 class="service-name">CX Advisory</h3>
+          <p class="service-desc">Customer journeys in government and enterprise are rarely designed from the citizen or customer's perspective — they reflect internal structure, not external need. We map the current experience, identify the friction that costs trust and throughput, and define a target journey worth building toward.</p>
+        </div>
+        <div class="service-card reveal reveal-d2">
+          <span class="service-num">02</span>
+          <h3 class="service-name">Design Thinking</h3>
+          <p class="service-desc">The hardest part of any transformation is aligning cross-functional stakeholders on what to build and why. Our facilitated workshops compress weeks of internal debate into structured, human-centered sessions that produce a shared problem definition, prioritised opportunities, and a direction everyone has shaped.</p>
+        </div>
+        <div class="service-card reveal reveal-d3">
+          <span class="service-num">03</span>
+          <h3 class="service-name">Product Management as a Service</h3>
+          <p class="service-desc">Building a new digital product requires a senior product function — but standing one up permanently is expensive and slow. We embed end-to-end product ownership into your team: roadmap definition, backlog management, sprint governance, and stakeholder alignment, for as long as you need it.</p>
+        </div>
+        <div class="service-card reveal reveal-d1">
+          <span class="service-num">04</span>
+          <h3 class="service-name">Digital Experience Consulting &amp; Implementation</h3>
+          <p class="service-desc">We advise on platform selection across DXP, low-code, and headless architectures — then build and deliver. Our full-stack technology alliances mean we know the leading platforms deeply, and we leverage that depth to accelerate implementation and compress TCO.</p>
+        </div>
+        <div class="service-card reveal reveal-d2">
+          <span class="service-num">05</span>
+          <h3 class="service-name">Project Management Advisory</h3>
+          <p class="service-desc">Large, multi-vendor digital programmes require governance architecture, not just project management. We bring structured oversight, delivery frameworks, and executive reporting to engagements where accountability is distributed and the cost of slippage is high.</p>
+        </div>
+        <div class="service-card reveal reveal-d3">
+          <span class="service-num">06</span>
+          <h3 class="service-name">Product Engineering</h3>
+          <p class="service-desc">Design &amp; build of digital products across web, mobile, and marketplace platforms — architected for scale, integrated with existing ecosystems, and launched to users. We treat engineering as an extension of the product strategy, not a separate workstream.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── ABOUT ─────────────────────────────── -->
+    <section class="about container" id="about">
+      <div class="about-inner">
+        <div class="about-left reveal">
+          <div class="eyebrow" style="margin-bottom:32px;">About</div>
+          <h2 class="about-name">
+            Saranga<br />
+            <em>Pani.</em>
+          </h2>
+          <div class="about-title">
+            Senior Director<br />
+            Digital Experience Consulting<br />
+            &amp; Implementation — Middle East
+          </div>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-num">10+</span>
+              <span class="stat-label">Years Across Disciplines</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">GCC</span>
+              <span class="stat-label">Regional Focus</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">6</span>
+              <span class="stat-label">Service Lines</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">3</span>
+              <span class="stat-label">Sectors Served</span>
+            </div>
+          </div>
+          <div class="alliance-tag">
+            <p class="alliance-body">
+              Full-stack technology alliances across the leading DXP, low-code, and digital experience platforms — accelerating delivery and compressing time to value at enterprise scale.
+            </p>
+          </div>
+        </div>
+
+        <div class="about-right">
+          <div class="section-label reveal">Background</div>
+          <div class="about-bio reveal reveal-d1">
+            <p>
+              Most digital transformation engagements fail not because the strategy was wrong — but because no one stayed to navigate the hard middle. The discovery workshop concludes. The presentation lands well. And then the momentum dissipates.
+            </p>
+            <p>
+              That gap is where we operate. We enter engagements as advisors and remain as delivery partners — embedded in the client's context, accountable to the outcome, and present through every phase from vision to launch.
+            </p>
+            <p>
+              Saranga Pani leads the <strong>Digital Experience Consulting &amp; Implementation practice for the Middle East region</strong>, based in Dubai. Over more than a decade navigating strategy, product management, engineering, and consulting, the practice has built a perspective that breadth alone cannot manufacture — one shaped by having done all of it, across the full arc of a digital engagement.
+            </p>
+            <p>
+              The practice has supported sports &amp; entertainment industry leaders, leading freezones in the region, and government ministries &amp; departments — running design thinking workshops, building digital platforms, and defining product strategies that survive contact with reality.
+            </p>
+            <p>
+              <strong>Our technology alliances</strong> span the leading DXP, low-code, and digital experience platforms — giving clients access to battle-tested, OOTB capability without the procurement overhead, and accelerating time to value across web, mobile, and marketplace delivery.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── TESTIMONIALS ──────────────────────── -->
+    <section class="testimonials container" id="testimonials">
+      <div class="testimonials-header reveal">
+        <div>
+          <div class="section-label">What Clients Say</div>
+          <h2 class="testimonials-title">
+            The measure of good work is<br />
+            <em>what clients say after.</em>
+          </h2>
+        </div>
+      </div>
+      <div class="testimonials-grid">
+        <div class="tcard tcard-placeholder reveal reveal-d1">
+          <p class="tcard-quote">Testimonial — Government / Ministry client. Quality of advisory, stakeholder alignment, delivery follow-through.</p>
+          <div class="tcard-attr">
+            <div class="tcard-name">Client Name</div>
+            <div class="tcard-role">Director, Government Entity · GCC</div>
+          </div>
+        </div>
+        <div class="tcard tcard-placeholder reveal reveal-d2">
+          <p class="tcard-quote">Testimonial — Enterprise client. Platform delivery, depth of expertise, trusted advisor relationship.</p>
+          <div class="tcard-attr">
+            <div class="tcard-name">Client Name</div>
+            <div class="tcard-role">CIO, Large Enterprise · UAE</div>
+          </div>
+        </div>
+        <div class="tcard tcard-placeholder reveal reveal-d3">
+          <p class="tcard-quote">Testimonial — CX / Product engagement. Tangible outcome, experience improvement, team integration.</p>
+          <div class="tcard-attr">
+            <div class="tcard-name">Client Name</div>
+            <div class="tcard-role">CDO, Sports &amp; Entertainment · Abu Dhabi</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── CTA BAND ──────────────────────────── -->
+    <section class="cta-band">
+      <div class="cta-glow" aria-hidden="true"></div>
+      <div class="cta-inner container reveal">
+        <h2 class="cta-headline">
+          The most useful first step<br />
+          is <em>a conversation.</em>
+        </h2>
+        <p class="cta-body">
+          Whether you are scoping a transformation programme, evaluating a platform, or building the case for a new digital product — a 30-minute discovery call is where clarity begins. We arrive prepared, and we leave you with a sharper frame for whatever comes next.
+        </p>
+        <div class="cta-actions">
+          <a href="#contact" class="btn-primary">Book a Discovery Call</a>
+          <a href="#contact" class="btn-ghost">Send us a brief</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── CONTACT ───────────────────────────── -->
+    <section class="contact container" id="contact">
+      <div class="contact-inner">
+        <div class="contact-left reveal">
+          <div class="section-label">Let's Talk</div>
+          <h2 class="contact-headline">
+            Tell us what<br />
+            you are<br />
+            <em>navigating.</em>
+          </h2>
+          <p class="contact-body">
+            Whether you are running a government digitalisation programme, building a new digital product, or evaluating a platform — the most useful first step is a direct conversation.
+          </p>
+          <a href="mailto:saranga.bordoloi@gmail.com" class="contact-email">saranga.bordoloi@gmail.com</a>
+        </div>
+
+        <div class="contact-right reveal reveal-d2">
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="field-row">
+              <div class="field">
+                <label for="f-name">Name</label>
+                <input id="f-name" type="text" placeholder="Your full name" required />
+              </div>
+              <div class="field">
+                <label for="f-org">Organisation</label>
+                <input id="f-org" type="text" placeholder="Ministry / Company" />
+              </div>
+            </div>
+            <div class="field">
+              <label for="f-email">Email</label>
+              <input id="f-email" type="email" placeholder="your@email.com" required />
+            </div>
+            <div class="field">
+              <label for="f-focus">What are you looking to achieve?</label>
+              <select id="f-focus">
+                <option value="" disabled selected>Select a focus area</option>
+                <option>CX Advisory &amp; Journey Design</option>
+                <option>Design Thinking Workshop</option>
+                <option>Product Management as a Service</option>
+                <option>Digital Experience Platform (DXP / Low-code)</option>
+                <option>Project Management Advisory</option>
+                <option>Product Engineering</option>
+                <option>General Conversation</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="f-msg">Tell us more</label>
+              <textarea id="f-msg" placeholder="Briefly describe the challenge or initiative you are working on..."></textarea>
+            </div>
+            <button type="submit" class="form-submit">Send &amp; Request a Call</button>
+            <div class="form-success" id="form-success">
+              Thank you. We will be in touch within one business day to schedule a discovery call and share a proposed agenda.
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── FOOTER ────────────────────────────── -->
+    <footer>
+      <div class="footer-logo">Saranga <span>Pani</span></div>
+      <div class="footer-tagline">Digital Experience Consulting &amp; Implementation &nbsp;·&nbsp; Dubai &nbsp;·&nbsp; GCC</div>
+    </footer>
+
+  </div><!-- /page -->
+
+  <!-- ── WIDGET LAUNCHERS ─────────────────────── -->
+  <div class="widget-launchers" id="widget-launchers">
+    <button class="launcher-proposal-btn" onclick="openWidget('proposal')" aria-label="Get a proposal">
+      <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor"><path d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6zm-1 7V3.5L18.5 9H13zm-2 8H7v-2h4v2zm4-4H7v-2h8v2z"/></svg>
+      Get Proposal
+    </button>
+    <button class="launcher-chat-btn" onclick="openWidget('chat')" aria-label="Ask me anything">
+      <svg viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H6l-2 2V4h16v12z"/></svg>
+    </button>
+  </div>
+
+  <!-- ── Q&A CHAT PANEL ───────────────────────── -->
+  <div class="chat-panel" id="chat-panel" role="dialog" aria-label="Chat with Saranga's office">
+    <div class="chat-panel-head">
+      <div class="chat-avatar">SP</div>
+      <div>
+        <div class="chat-agent-name">Saranga's Office</div>
+        <div class="chat-agent-status"><span class="status-dot"></span> Available now</div>
+      </div>
+      <button class="panel-close-btn" onclick="closeWidget()" aria-label="Close chat">
+        <svg viewBox="0 0 24 24"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+      </button>
+    </div>
+    <div class="chat-msgs" id="chat-msgs"></div>
+    <div class="chat-input-row">
+      <input class="chat-text-input" id="chat-input" type="text" placeholder="Ask me anything…" />
+      <button class="chat-send-btn" onclick="sendChatTyped()" aria-label="Send">
+        <svg viewBox="0 0 24 24"><path d="M2 21l21-9L2 3v7l15 2-15 2z"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- ── PROPOSAL PANEL ───────────────────────── -->
+  <div class="proposal-panel" id="proposal-panel" role="dialog" aria-label="Get a proposal">
+    <div class="proposal-panel-head">
+      <div class="proposal-avatar">
+        <svg viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6zm-1 7V3.5L18.5 9H13zm-2 8H7v-2h4v2zm4-4H7v-2h8v2z"/></svg>
+      </div>
+      <div>
+        <div class="proposal-panel-title">Get a Proposal</div>
+        <div class="proposal-panel-sub">Tailored to your challenge</div>
+      </div>
+      <button class="panel-close-btn" onclick="closeWidget()" aria-label="Close">
+        <svg viewBox="0 0 24 24"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+      </button>
+    </div>
+    <div class="proposal-progress">
+      <div class="progress-meta">
+        <span class="progress-label">Step <span id="proposal-step-num">—</span> of 6</span>
+      </div>
+      <div class="progress-track">
+        <div class="progress-fill" id="proposal-progress-fill"></div>
+      </div>
+    </div>
+    <div class="chat-msgs" id="proposal-msgs"></div>
+    <div class="chat-input-row" id="proposal-input-row">
+      <input class="chat-text-input" id="proposal-input" type="text" placeholder="Type your answer…" />
+      <button class="chat-send-btn" onclick="sendProposalTyped()" aria-label="Send">
+        <svg viewBox="0 0 24 24"><path d="M2 21l21-9L2 3v7l15 2-15 2z"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- ── SCRIPTS ──────────────────────────────── -->
+  <script>
+    /* ── NAV ───────────────────────────────── */
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 50);
+    }, { passive: true });
+
+    function toggleMenu() {
+      document.getElementById('nav-links').classList.toggle('open');
+    }
+    function closeMenu() {
+      document.getElementById('nav-links').classList.remove('open');
+    }
+
+    /* ── SCROLL REVEAL ─────────────────────── */
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+    /* ── CONTACT FORM ──────────────────────── */
+    document.getElementById('contact-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const form = e.target;
+      form.querySelectorAll('input, select, textarea, button').forEach(el => {
+        el.style.opacity = '0.4';
+        el.disabled = true;
+      });
+      document.getElementById('form-success').style.display = 'block';
+    });
+
+    /* ── WIDGET STATE ──────────────────────── */
+    let activeWidget = null;
+
+    function openWidget(type) {
+      document.getElementById('widget-launchers').classList.add('hidden');
+      if (type === 'chat') {
+        document.getElementById('chat-panel').classList.add('open');
+        activeWidget = 'chat';
+        if (!chatStarted) { chatStarted = true; showChatGreeting(); }
+        setTimeout(() => document.getElementById('chat-input').focus(), 300);
+      } else if (type === 'proposal') {
+        document.getElementById('proposal-panel').classList.add('open');
+        activeWidget = 'proposal';
+        if (!proposalStarted) { proposalStarted = true; startProposalIntake(); }
+        else { setTimeout(() => document.getElementById('proposal-input').focus(), 300); }
+      }
+    }
+
+    function closeWidget() {
+      if (activeWidget === 'chat') {
+        document.getElementById('chat-panel').classList.remove('open');
+      } else if (activeWidget === 'proposal') {
+        document.getElementById('proposal-panel').classList.remove('open');
+      }
+      activeWidget = null;
+      document.getElementById('widget-launchers').classList.remove('hidden');
+    }
+
+    /* ── SHARED HELPERS ────────────────────── */
+    function makeBubble(text, role) {
+      const row = document.createElement('div');
+      row.className = 'cmsg ' + role;
+      const bub = document.createElement('div');
+      bub.className = 'cmsg-bubble';
+      bub.textContent = text;
+      row.appendChild(bub);
+      return row;
+    }
+
+    function makeTypingRow(id) {
+      const row = document.createElement('div');
+      row.className = 'cmsg bot';
+      row.id = id;
+      row.innerHTML = '<div class="typing-bub"><div class="t-dot"></div><div class="t-dot"></div><div class="t-dot"></div></div>';
+      return row;
+    }
+
+    function scrollEl(el) { el.scrollTop = el.scrollHeight; }
+
+    /* ── Q&A CHAT ──────────────────────────── */
+    let chatStarted = false;
+    let chatWaiting = false;
+    let chatHistory = [];
+
+    const chatMsgs  = document.getElementById('chat-msgs');
+    const chatInput = document.getElementById('chat-input');
+
+    function showChatGreeting() {
+      chatMsgs.appendChild(makeBubble("Ask me anything about the practice — services, approach, or how we might work together.", 'bot'));
+      scrollEl(chatMsgs);
+    }
+
+    async function sendChatMessage() {
+      if (chatWaiting) return;
+      const text = chatInput.value.trim();
+      if (!text) return;
+
+      chatInput.value = '';
+      chatInput.disabled = true;
+      chatWaiting = true;
+
+      chatMsgs.appendChild(makeBubble(text, 'user'));
+      chatHistory.push({ role: 'user', content: text });
+      scrollEl(chatMsgs);
+
+      const typingRow = makeTypingRow('chat-typing');
+      chatMsgs.appendChild(typingRow);
+      scrollEl(chatMsgs);
+
+      try {
+        const res = await fetch('/api/chat', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ messages: chatHistory })
+        });
+        const data = await res.json();
+        typingRow.remove();
+
+        const reply = data.reply || data.error || 'Something went wrong. Please try again.';
+        chatMsgs.appendChild(makeBubble(reply, 'bot'));
+        scrollEl(chatMsgs);
+        if (data.reply) chatHistory.push({ role: 'assistant', content: reply });
+      } catch (err) {
+        typingRow.remove();
+        chatMsgs.appendChild(makeBubble('Something went wrong. Please try again.', 'bot'));
+        scrollEl(chatMsgs);
+      }
+
+      chatWaiting = false;
+      chatInput.disabled = false;
+      chatInput.focus();
+    }
+
+    function sendChatTyped() { sendChatMessage(); }
+
+    chatInput.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); sendChatMessage(); }
+    });
+
+    /* ── PROPOSAL INTAKE ───────────────────── */
+    let proposalStarted  = false;
+    let proposalWaiting  = false;
+    let proposalComplete = false;
+    let proposalHistory  = [];
+
+    const proposalMsgs  = document.getElementById('proposal-msgs');
+    const proposalInput = document.getElementById('proposal-input');
+
+    function updateProposalStep(step) {
+      document.getElementById('proposal-step-num').textContent = step;
+      document.getElementById('proposal-progress-fill').style.width = ((step / 6) * 100) + '%';
+    }
+
+    async function startProposalIntake() {
+      proposalHistory.push({ role: 'user', content: "I'd like to get a proposal." });
+
+      const typingRow = makeTypingRow('proposal-typing');
+      proposalMsgs.appendChild(typingRow);
+      scrollEl(proposalMsgs);
+
+      try {
+        const res = await fetch('/api/chat', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ messages: proposalHistory })
+        });
+        const data = await res.json();
+        typingRow.remove();
+
+        if (data.reply) {
+          proposalMsgs.appendChild(makeBubble(data.reply, 'bot'));
+          scrollEl(proposalMsgs);
+          proposalHistory.push({ role: 'assistant', content: data.reply });
+        }
+        if (data.intake_step) updateProposalStep(data.intake_step);
+      } catch (err) {
+        typingRow.remove();
+        proposalMsgs.appendChild(makeBubble('Something went wrong. Please try again.', 'bot'));
+        scrollEl(proposalMsgs);
+      }
+
+      setTimeout(() => proposalInput.focus(), 100);
+    }
+
+    async function sendProposalMessage() {
+      if (proposalWaiting || proposalComplete) return;
+      const text = proposalInput.value.trim();
+      if (!text) return;
+
+      proposalInput.value = '';
+      proposalInput.disabled = true;
+      proposalWaiting = true;
+
+      proposalMsgs.appendChild(makeBubble(text, 'user'));
+      proposalHistory.push({ role: 'user', content: text });
+      scrollEl(proposalMsgs);
+
+      const typingRow = makeTypingRow('proposal-typing');
+      proposalMsgs.appendChild(typingRow);
+      scrollEl(proposalMsgs);
+
+      try {
+        const res = await fetch('/api/chat', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ messages: proposalHistory })
+        });
+        const data = await res.json();
+        typingRow.remove();
+
+        if (data.reply) {
+          proposalMsgs.appendChild(makeBubble(data.reply, 'bot'));
+          scrollEl(proposalMsgs);
+          proposalHistory.push({ role: 'assistant', content: data.reply });
+        }
+        if (data.intake_step) updateProposalStep(data.intake_step);
+
+        if (data.intake_complete && data.intake_data) {
+          proposalComplete = true;
+          document.getElementById('proposal-input-row').style.display = 'none';
+          fetch('/api/generate-proposal', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ intake_data: data.intake_data, conversation: proposalHistory })
+          }).catch(err => console.error('generate-proposal error:', err));
+        }
+      } catch (err) {
+        typingRow.remove();
+        proposalMsgs.appendChild(makeBubble('Something went wrong. Please try again.', 'bot'));
+        scrollEl(proposalMsgs);
+      }
+
+      proposalWaiting = false;
+      if (!proposalComplete) {
+        proposalInput.disabled = false;
+        proposalInput.focus();
+      }
+    }
+
+    function sendProposalTyped() { sendProposalMessage(); }
+
+    proposalInput.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); sendProposalMessage(); }
+    });
+  </script>
+
+</body>
+</html>

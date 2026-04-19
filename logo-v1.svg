@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 56" width="310" height="56" role="img" aria-label="Saranga Pani — Digital Experience, GCC">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&family=Sora:wght@300;400&display=swap');
+    </style>
+  </defs>
+
+  <!-- ── MARK (44×44, centered at 28,28 within 56px height) ── -->
+
+  <!-- Outer diamond frame -->
+  <polygon
+    points="28,4 52,28 28,52 4,28"
+    fill="none"
+    stroke="#C4903F"
+    stroke-width="1.1"
+  />
+
+  <!-- Inner solid diamond -->
+  <polygon
+    points="28,17 39,28 28,39 17,28"
+    fill="#C4903F"
+  />
+
+  <!-- Spine lines: outer tip → inner tip -->
+  <line x1="28" y1="4"  x2="28" y2="17" stroke="#C4903F" stroke-width="0.9" opacity="0.55"/>
+  <line x1="52" y1="28" x2="39" y2="28" stroke="#C4903F" stroke-width="0.9" opacity="0.55"/>
+  <line x1="28" y1="52" x2="28" y2="39" stroke="#C4903F" stroke-width="0.9" opacity="0.55"/>
+  <line x1="4"  y1="28" x2="17" y2="28" stroke="#C4903F" stroke-width="0.9" opacity="0.55"/>
+
+  <!-- Tip dots at outer vertices -->
+  <circle cx="28" cy="4"  r="1.4" fill="#C4903F"/>
+  <circle cx="52" cy="28" r="1.4" fill="#C4903F"/>
+  <circle cx="28" cy="52" r="1.4" fill="#C4903F"/>
+  <circle cx="4"  cy="28" r="1.4" fill="#C4903F"/>
+
+  <!-- ── WORDMARK ── -->
+
+  <!-- Primary name -->
+  <text
+    x="70" y="31"
+    font-family="'Cormorant Garamond', Georgia, serif"
+    font-size="21"
+    font-weight="300"
+    letter-spacing="3.5"
+    fill="currentColor"
+  >SARANGA PANI</text>
+
+  <!-- Separator rule -->
+  <line x1="70" y1="36" x2="308" y2="36" stroke="#C4903F" stroke-width="0.5" opacity="0.4"/>
+
+  <!-- Tagline -->
+  <text
+    x="70" y="48"
+    font-family="'Sora', Arial, sans-serif"
+    font-size="7.5"
+    font-weight="300"
+    letter-spacing="3.2"
+    fill="#C4903F"
+  >DIGITAL EXPERIENCE  ·  GCC</text>
+</svg>
